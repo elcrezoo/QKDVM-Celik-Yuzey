@@ -1,0 +1,11 @@
+kat 6
+kat 7
+kat 3
+kat 8
+kat 2
+kat 1
+kat 0
+kat 4
+kat 5
+kat 9
+bitti

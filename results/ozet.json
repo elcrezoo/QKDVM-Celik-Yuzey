@@ -1,0 +1,340 @@
+{
+ "wilcoxon_sinif": {
+  "test_sayisi": 216,
+  "p_ham_lt_05": 64,
+  "p_holm_lt_05": 0,
+  "holm_anlamli": []
+ },
+ "mcnemar": {
+  "test_sayisi": 72,
+  "holm_anlamli": [
+   {
+    "boyut": "4",
+    "n_egitim": 10,
+    "kosul": "bulanik0.5",
+    "b": 390.0,
+    "c": 636.0
+   },
+   {
+    "boyut": "4",
+    "n_egitim": 10,
+    "kosul": "bulanik1",
+    "b": 373.0,
+    "c": 749.0
+   },
+   {
+    "boyut": "4",
+    "n_egitim": 10,
+    "kosul": "bulanik1.5",
+    "b": 344.0,
+    "c": 705.0
+   },
+   {
+    "boyut": "4",
+    "n_egitim": 10,
+    "kosul": "bulanik2",
+    "b": 331.0,
+    "c": 626.0
+   },
+   {
+    "boyut": "4",
+    "n_egitim": 10,
+    "kosul": "gurultu10",
+    "b": 228.0,
+    "c": 386.0
+   },
+   {
+    "boyut": "4",
+    "n_egitim": 10,
+    "kosul": "gurultu20",
+    "b": 210.0,
+    "c": 304.0
+   },
+   {
+    "boyut": "4",
+    "n_egitim": 10,
+    "kosul": "gurultu5",
+    "b": 309.0,
+    "c": 489.0
+   },
+   {
+    "boyut": "4",
+    "n_egitim": 10,
+    "kosul": "temiz",
+    "b": 325.0,
+    "c": 525.0
+   },
+   {
+    "boyut": "4",
+    "n_egitim": 20,
+    "kosul": "bulanik1",
+    "b": 287.0,
+    "c": 393.0
+   },
+   {
+    "boyut": "4",
+    "n_egitim": 20,
+    "kosul": "bulanik1.5",
+    "b": 275.0,
+    "c": 388.0
+   },
+   {
+    "boyut": "4",
+    "n_egitim": 20,
+    "kosul": "bulanik2",
+    "b": 272.0,
+    "c": 365.0
+   },
+   {
+    "boyut": "4",
+    "n_egitim": 50,
+    "kosul": "bulanik1",
+    "b": 192.0,
+    "c": 279.0
+   },
+   {
+    "boyut": "4",
+    "n_egitim": 50,
+    "kosul": "gurultu30",
+    "b": 82.0,
+    "c": 141.0
+   },
+   {
+    "boyut": "8",
+    "n_egitim": 10,
+    "kosul": "bulanik0.5",
+    "b": 314.0,
+    "c": 491.0
+   },
+   {
+    "boyut": "8",
+    "n_egitim": 10,
+    "kosul": "bulanik1",
+    "b": 238.0,
+    "c": 325.0
+   },
+   {
+    "boyut": "8",
+    "n_egitim": 10,
+    "kosul": "bulanik2",
+    "b": 244.0,
+    "c": 328.0
+   },
+   {
+    "boyut": "8",
+    "n_egitim": 10,
+    "kosul": "gurultu10",
+    "b": 233.0,
+    "c": 436.0
+   },
+   {
+    "boyut": "8",
+    "n_egitim": 10,
+    "kosul": "gurultu20",
+    "b": 212.0,
+    "c": 309.0
+   },
+   {
+    "boyut": "8",
+    "n_egitim": 10,
+    "kosul": "gurultu5",
+    "b": 309.0,
+    "c": 503.0
+   },
+   {
+    "boyut": "8",
+    "n_egitim": 10,
+    "kosul": "temiz",
+    "b": 319.0,
+    "c": 420.0
+   }
+  ],
+  "tekrar_duzeyinde_anlamli": "237 / 720"
+ },
+ "dusus_kuantum_daha_az": "22 / 64 kosulda",
+ "dusus_holm_anlamli": 0,
+ "cka": [
+  {
+   "boyut": "4",
+   "n_egitim": 10,
+   "mean": 0.779,
+   "std": 0.103
+  },
+  {
+   "boyut": "4",
+   "n_egitim": 20,
+   "mean": 0.669,
+   "std": 0.135
+  },
+  {
+   "boyut": "4",
+   "n_egitim": 50,
+   "mean": 0.727,
+   "std": 0.081
+  },
+  {
+   "boyut": "4",
+   "n_egitim": 100,
+   "mean": 0.731,
+   "std": 0.079
+  },
+  {
+   "boyut": "8",
+   "n_egitim": 10,
+   "mean": 0.496,
+   "std": 0.129
+  },
+  {
+   "boyut": "8",
+   "n_egitim": 20,
+   "mean": 0.545,
+   "std": 0.119
+  },
+  {
+   "boyut": "8",
+   "n_egitim": 50,
+   "mean": 0.534,
+   "std": 0.084
+  },
+  {
+   "boyut": "8",
+   "n_egitim": 100,
+   "mean": 0.546,
+   "std": 0.09
+  }
+ ],
+ "bw_dagilimi": {
+  "4|0.005": 5,
+  "4|0.01": 6,
+  "4|0.025": 18,
+  "4|0.05": 8,
+  "4|0.1": 3,
+  "8|0.005": 9,
+  "8|0.01": 15,
+  "8|0.025": 16
+ },
+ "egitim_suresi_s": {
+  "4|dogrusal": 0.09,
+  "4|kuantum": 19.9,
+  "4|polinom": 0.19,
+  "4|rbf": 0.58,
+  "8|dogrusal": 0.1,
+  "8|kuantum": 41.44,
+  "8|polinom": 0.18,
+  "8|rbf": 0.53
+ },
+ "regresyon_temiz": [
+  {
+   "boyut": "4",
+   "n_egitim": 10,
+   "kosul": "temiz",
+   "mae_taban": 0.1282,
+   "mae_kuantum": 0.1313,
+   "mae_rbf": 0.1296,
+   "p_kuantum_lt_taban": 0.9678,
+   "p_rbf_lt_taban": 0.7842,
+   "p_kuantum_vs_rbf": 0.4316,
+   "p_kuantum_lt_taban_holm": 1.0,
+   "p_rbf_lt_taban_holm": 1.0,
+   "p_kuantum_vs_rbf_holm": 1.0
+  },
+  {
+   "boyut": "4",
+   "n_egitim": 20,
+   "kosul": "temiz",
+   "mae_taban": 0.1253,
+   "mae_kuantum": 0.1273,
+   "mae_rbf": 0.1279,
+   "p_kuantum_lt_taban": 0.8623,
+   "p_rbf_lt_taban": 0.9346,
+   "p_kuantum_vs_rbf": 0.9219,
+   "p_kuantum_lt_taban_holm": 1.0,
+   "p_rbf_lt_taban_holm": 1.0,
+   "p_kuantum_vs_rbf_holm": 1.0
+  },
+  {
+   "boyut": "4",
+   "n_egitim": 50,
+   "kosul": "temiz",
+   "mae_taban": 0.1243,
+   "mae_kuantum": 0.1239,
+   "mae_rbf": 0.1209,
+   "p_kuantum_lt_taban": 0.3848,
+   "p_rbf_lt_taban": 0.042,
+   "p_kuantum_vs_rbf": 0.1309,
+   "p_kuantum_lt_taban_holm": 1.0,
+   "p_rbf_lt_taban_holm": 1.0,
+   "p_kuantum_vs_rbf_holm": 1.0
+  },
+  {
+   "boyut": "4",
+   "n_egitim": 100,
+   "kosul": "temiz",
+   "mae_taban": 0.123,
+   "mae_kuantum": 0.1147,
+   "mae_rbf": 0.1142,
+   "p_kuantum_lt_taban": 0.001,
+   "p_rbf_lt_taban": 0.001,
+   "p_kuantum_vs_rbf": 0.6953,
+   "p_kuantum_lt_taban_holm": 0.0703,
+   "p_rbf_lt_taban_holm": 0.0703,
+   "p_kuantum_vs_rbf_holm": 1.0
+  },
+  {
+   "boyut": "8",
+   "n_egitim": 10,
+   "kosul": "temiz",
+   "mae_taban": 0.1282,
+   "mae_kuantum": 0.13,
+   "mae_rbf": 0.1258,
+   "p_kuantum_lt_taban": 0.8838,
+   "p_rbf_lt_taban": 0.042,
+   "p_kuantum_vs_rbf": 0.0059,
+   "p_kuantum_lt_taban_holm": 1.0,
+   "p_rbf_lt_taban_holm": 1.0,
+   "p_kuantum_vs_rbf_holm": 0.4219
+  },
+  {
+   "boyut": "8",
+   "n_egitim": 20,
+   "kosul": "temiz",
+   "mae_taban": 0.1253,
+   "mae_kuantum": 0.1264,
+   "mae_rbf": 0.1226,
+   "p_kuantum_lt_taban": 0.7539,
+   "p_rbf_lt_taban": 0.042,
+   "p_kuantum_vs_rbf": 0.0137,
+   "p_kuantum_lt_taban_holm": 1.0,
+   "p_rbf_lt_taban_holm": 1.0,
+   "p_kuantum_vs_rbf_holm": 0.9707
+  },
+  {
+   "boyut": "8",
+   "n_egitim": 50,
+   "kosul": "temiz",
+   "mae_taban": 0.1243,
+   "mae_kuantum": 0.1179,
+   "mae_rbf": 0.1175,
+   "p_kuantum_lt_taban": 0.001,
+   "p_rbf_lt_taban": 0.001,
+   "p_kuantum_vs_rbf": 0.8457,
+   "p_kuantum_lt_taban_holm": 0.0703,
+   "p_rbf_lt_taban_holm": 0.0703,
+   "p_kuantum_vs_rbf_holm": 1.0
+  },
+  {
+   "boyut": "8",
+   "n_egitim": 100,
+   "kosul": "temiz",
+   "mae_taban": 0.123,
+   "mae_kuantum": 0.1124,
+   "mae_rbf": 0.1112,
+   "p_kuantum_lt_taban": 0.001,
+   "p_rbf_lt_taban": 0.001,
+   "p_kuantum_vs_rbf": 0.1602,
+   "p_kuantum_lt_taban_holm": 0.0703,
+   "p_rbf_lt_taban_holm": 0.0703,
+   "p_kuantum_vs_rbf_holm": 1.0
+  }
+ ]
+}

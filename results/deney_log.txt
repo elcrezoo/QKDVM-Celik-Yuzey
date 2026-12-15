@@ -1,0 +1,45 @@
+<dynamic-code>:153: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+<dynamic-code>:153: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+<dynamic-code>:153: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+<dynamic-code>:153: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+tekrar 5 n_egitim 10: 281 s
+tekrar 0 n_egitim 10: 282 s
+tekrar 3 n_egitim 10: 282 s
+tekrar 7 n_egitim 10: 282 s
+tekrar 1 n_egitim 10: 283 s
+tekrar 2 n_egitim 10: 283 s
+tekrar 8 n_egitim 10: 283 s
+tekrar 4 n_egitim 10: 284 s
+tekrar 6 n_egitim 10: 285 s
+tekrar 9 n_egitim 10: 284 s
+tekrar 3 n_egitim 20: 335 s
+tekrar 4 n_egitim 20: 336 s
+tekrar 0 n_egitim 20: 337 s
+tekrar 1 n_egitim 20: 337 s
+tekrar 2 n_egitim 20: 337 s
+tekrar 5 n_egitim 20: 337 s
+tekrar 6 n_egitim 20: 323 s
+tekrar 7 n_egitim 20: 324 s
+tekrar 8 n_egitim 20: 323 s
+tekrar 9 n_egitim 20: 324 s
+tekrar 2 n_egitim 50: 491 s
+tekrar 1 n_egitim 50: 492 s
+tekrar 0 n_egitim 50: 492 s
+tekrar 3 n_egitim 50: 493 s
+tekrar 5 n_egitim 50: 494 s
+tekrar 4 n_egitim 50: 495 s
+tekrar 6 n_egitim 50: 485 s
+tekrar 7 n_egitim 50: 485 s
+tekrar 9 n_egitim 50: 485 s
+tekrar 8 n_egitim 50: 486 s
+tekrar 1 n_egitim 100: 715 s
+tekrar 0 n_egitim 100: 717 s
+tekrar 4 n_egitim 100: 594 s
+tekrar 5 n_egitim 100: 593 s
+tekrar 3 n_egitim 100: 596 s
+tekrar 2 n_egitim 100: 598 s
+tekrar 7 n_egitim 100: 492 s
+tekrar 6 n_egitim 100: 495 s
+tekrar 8 n_egitim 100: 495 s
+tekrar 9 n_egitim 100: 495 s
+bitti: 1278 s

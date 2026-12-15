@@ -1,0 +1,86 @@
+kubit 4 kat 1: RBF 0.813  ZZ 0.811  (4 s)
+kubit 4 kat 4: RBF 0.809  ZZ 0.796  (4 s)
+kubit 4 kat 2: RBF 0.831  ZZ 0.826  (4 s)
+kubit 4 kat 3: RBF 0.824  ZZ 0.818  (4 s)
+kubit 4 kat 0: RBF 0.792  ZZ 0.775  (4 s)
+kubit 4 kat 5: RBF 0.828  ZZ 0.810  (4 s)
+kubit 4 kat 7: RBF 0.799  ZZ 0.813  (4 s)
+kubit 4 kat 6: RBF 0.805  ZZ 0.801  (4 s)
+kubit 4 kat 8: RBF 0.787  ZZ 0.783  (4 s)
+kubit 4 kat 9: RBF 0.843  ZZ 0.852  (4 s)
+kubit 6 kat 4: RBF 0.824  ZZ 0.824  (5 s)
+kubit 6 kat 2: RBF 0.830  ZZ 0.832  (5 s)
+kubit 6 kat 1: RBF 0.846  ZZ 0.847  (5 s)
+kubit 6 kat 3: RBF 0.859  ZZ 0.856  (5 s)
+kubit 6 kat 0: RBF 0.829  ZZ 0.812  (5 s)
+kubit 6 kat 6: RBF 0.834  ZZ 0.835  (5 s)
+kubit 6 kat 7: RBF 0.838  ZZ 0.846  (5 s)
+kubit 6 kat 5: RBF 0.844  ZZ 0.853  (5 s)
+kubit 6 kat 8: RBF 0.822  ZZ 0.790  (5 s)
+kubit 6 kat 9: RBF 0.869  ZZ 0.861  (5 s)
+kubit 8 kat 3: RBF 0.886  ZZ 0.886  (6 s)
+kubit 8 kat 2: RBF 0.869  ZZ 0.869  (6 s)
+kubit 8 kat 0: RBF 0.880  ZZ 0.860  (6 s)
+kubit 8 kat 1: RBF 0.866  ZZ 0.860  (6 s)
+kubit 8 kat 4: RBF 0.897  ZZ 0.897  (6 s)
+kubit 8 kat 7: RBF 0.865  ZZ 0.860  (6 s)
+kubit 8 kat 5: RBF 0.881  ZZ 0.878  (6 s)
+kubit 8 kat 8: RBF 0.881  ZZ 0.846  (6 s)
+kubit 8 kat 6: RBF 0.878  ZZ 0.873  (6 s)
+kubit 8 kat 9: RBF 0.907  ZZ 0.900  (6 s)
+kubit 10 kat 1: RBF 0.899  ZZ 0.888  (25 s)
+kubit 10 kat 3: RBF 0.905  ZZ 0.897  (26 s)
+kubit 10 kat 2: RBF 0.862  ZZ 0.886  (26 s)
+kubit 10 kat 0: RBF 0.905  ZZ 0.883  (26 s)
+kubit 10 kat 4: RBF 0.897  ZZ 0.889  (27 s)
+kubit 10 kat 5: RBF 0.897  ZZ 0.908  (24 s)
+kubit 10 kat 6: RBF 0.878  ZZ 0.881  (24 s)
+kubit 10 kat 8: RBF 0.900  ZZ 0.894  (24 s)
+kubit 10 kat 7: RBF 0.888  ZZ 0.860  (25 s)
+kubit 10 kat 9: RBF 0.908  ZZ 0.910  (24 s)
+kubit 12 kat 4: RBF 0.922  ZZ 0.925  (117 s)
+kubit 12 kat 2: RBF 0.892  ZZ 0.891  (120 s)
+kubit 12 kat 3: RBF 0.933  ZZ 0.928  (121 s)
+kubit 12 kat 1: RBF 0.916  ZZ 0.900  (121 s)
+kubit 12 kat 0: RBF 0.917  ZZ 0.925  (122 s)
+kubit 12 kat 5: RBF 0.916  ZZ 0.911  (114 s)
+kubit 12 kat 6: RBF 0.904  ZZ 0.903  (116 s)
+kubit 12 kat 7: RBF 0.910  ZZ 0.899  (118 s)
+kubit 12 kat 9: RBF 0.914  ZZ 0.919  (118 s)
+kubit 12 kat 8: RBF 0.928  ZZ 0.914  (119 s)
+kubit 14 kat 0: RBF 0.939  ZZ 0.928  (232 s)
+kubit 14 kat 1: RBF 0.936  ZZ 0.925  (211 s)
+kubit 14 kat 2: RBF 0.920  ZZ 0.928  (215 s)
+kubit 14 kat 3: RBF 0.936  ZZ 0.933  (245 s)
+kubit 14 kat 4: RBF 0.910  ZZ 0.933  (221 s)
+kubit 14 kat 5: RBF 0.941  ZZ 0.933  (261 s)
+kubit 14 kat 6: RBF 0.917  ZZ 0.925  (195 s)
+kubit 14 kat 7: RBF 0.908  ZZ 0.908  (179 s)
+kubit 14 kat 8: RBF 0.942  ZZ 0.922  (180 s)
+kubit 14 kat 9: RBF 0.922  ZZ 0.936  (202 s)
+kubit 16 kat 0: RBF 0.923  ZZ 0.950  (1161 s)
+kubit 16 kat 1: RBF 0.918  ZZ 0.927  (1407 s)
+kubit 16 kat 2: RBF 0.927  ZZ 0.922  (1392 s)
+kubit 16 kat 3: RBF 0.930  ZZ 0.939  (991 s)
+kubit 16 kat 4: RBF 0.916  ZZ 0.906  (1069 s)
+kubit 16 kat 5: RBF 0.938  ZZ 0.930  (992 s)
+kubit 16 kat 6: RBF 0.925  ZZ 0.914  (983 s)
+kubit 16 kat 7: RBF 0.924  ZZ 0.926  (1159 s)
+kubit 16 kat 8: RBF 0.942  ZZ 0.944  (1254 s)
+kubit 16 kat 9: RBF 0.947  ZZ 0.933  (1215 s)
+              mean    std
+kubit model              
+4     RBF    0.813  0.018
+      ZZ     0.809  0.022
+6     RBF    0.839  0.015
+      ZZ     0.836  0.022
+8     RBF    0.881  0.013
+      ZZ     0.873  0.017
+10    RBF    0.894  0.014
+      ZZ     0.890  0.014
+12    RBF    0.915  0.012
+      ZZ     0.912  0.013
+14    RBF    0.927  0.013
+      ZZ     0.927  0.008
+16    RBF    0.929  0.010
+      ZZ     0.929  0.013

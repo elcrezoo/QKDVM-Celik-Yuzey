@@ -1,0 +1,7 @@
+# Python ortamı: başka bilgisayarda çalışmaz, requirements.txt ile yeniden kurulur
+.venv/
+__pycache__/
+*.pyc
+
+# Word geçici dosyaları
+~$*.docx
