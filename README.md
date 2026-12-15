@@ -36,7 +36,6 @@ Python 3.12, scikit-learn 1.10, Qiskit 2.6, qiskit-machine-learning 0.9; gürül
 | `src/donanim_gurultusu.py` | `results/donanim_gurultusu.csv`, `donanim_cekirdek_ornek.npz` |
 | `src/analiz.py` | `results/tablolar/`, `ozet.json` |
 | `src/sekiller.py` | `figures/` |
-| `src/rapor.py` | `rapor/On_Degerlendirme_Raporu.docx` |
 
 ## Yeniden üretmek
 
@@ -51,7 +50,6 @@ py -3.12 -m venv .venv
 .venv\Scripts\python src\donanim_gurultusu.py 5 10 16
 .venv\Scripts\python src\analiz.py
 .venv\Scripts\python src\sekiller.py
-.venv\Scripts\python src\rapor.py
 ```
 
 `deney.py` ikinci argümanı paralel iş sayısıdır. 20 çekirdekli dizüstünde tam deney yaklaşık 15–20 dakika sürer. GPU ya da kuantum donanımı gerekmez; kuantum çekirdek Qiskit durum vektörü simülasyonuyla tam (gürültüsüz) hesaplanır.
