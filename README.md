@@ -14,12 +14,11 @@ Kısıtlı veri ve görüntü bozulması altında deneysel bir değerlendirme (y
 | `src/tam_veri.py` | D2 tam veri deneyi (1.799 görüntü, 2×5 katlı CV) |
 | `src/kuantum_iyilestirme.py` | D3 kuantum varyantları (ZZ 1/2 katman, Z, PQK, 12 kubit) |
 | `src/donanim_gurultusu.py` | D4 donanım gürültüsü: IBM Kingston (Heron r2) gürültü modelli simülasyon, 120 görüntülük alt küme |
-| `src/sekiller.py` | Rapordaki 11 şekil |
+| `src/sekiller.py` | Rapordaki 12 şekil |
 | `src/analiz.py` | Tablolar, Wilcoxon / McNemar / Holm, şekiller |
-| `src/rapor.py` | Ön değerlendirme raporunu (Word) üretir |
+| `src/rapor.py` | Ön değerlendirme raporunu (Word) `rapor/` klasörüne üretir; rapor depoda paylaşılmamıştır |
 | `results/` | Ham sonuçlar (`siniflandirma.csv`, `regresyon.csv`), özet tablolar, `ozet.json` |
 | `figures/` | Rapordaki şekiller |
-| `rapor/` | Ön değerlendirme raporu |
 
 ## Çalışma ortamı
 
