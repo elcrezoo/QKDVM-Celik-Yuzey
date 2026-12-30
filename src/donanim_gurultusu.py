@@ -1,4 +1,4 @@
-"""D4: donanım gürültüsünün kuantum çekirdeğe etkisi (IBM gürültü modelli simülasyon).
+"""D5: donanım gürültüsünün kuantum çekirdeğe etkisi (IBM gürültü modelli simülasyon).
 
 Küçük alt küme: sınıf başına N_EG eğitim ve 10 test görüntüsü (varsayılan 10 + 10, 120 görüntü), PCA-8, 8 kubit.
 Çekirdek değeri compute-uncompute devresiyle hesaplanır: U(x) ardından U(x')† uygulanır, |0…0⟩ ölçülme olasılığı K(x, x')'dir.

@@ -1,4 +1,4 @@
-"""D5: kubit sayısı taraması. Tüm veri (1.799 görüntü), D2 ile aynı 2×5 katlı çapraz doğrulama.
+"""D4: kubit sayısı taraması. Tüm veri (1.799 görüntü), D2 ile aynı 2×5 katlı çapraz doğrulama.
 
 Her kat ve her q ∈ KUBITLER için: PCA-q girdisinde RBF-SVM ve ZZ (2 katman, tam dolanıklık) kuantum sadakat çekirdekli SVM.
 Bant genişliği b ve C iç 3 katlı CV ile seçilir (D3 ile aynı ızgara). Test: temiz ve bozulmuş koşullar.
